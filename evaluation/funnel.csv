@@ -1,0 +1,8 @@
+step_index,step,label,reached,moved_on,dropped,step_conversion,share_of_starts_lost,cumulative_reach,median_seconds
+0,start,Start application,20000,18618,1382,0.9309,0.0691,1.0,25.0
+1,personal_details,Personal details,18618,17676,942,0.9494,0.0471,0.9309,95.0
+2,identity_check,ID upload and selfie,17676,14154,3522,0.8007,0.1761,0.8838,212.3
+3,address_proof,Proof of address,14154,10827,3327,0.7649,0.1664,0.7077,279.6
+4,employment_income,Employment and income,10827,10402,425,0.9607,0.0213,0.5414,80.4
+5,fund_account,Fund the account,10402,9371,1031,0.9009,0.0516,0.5201,119.1
+6,submitted,Application submitted,9371,9371,0,1.0,0.0,0.4686,

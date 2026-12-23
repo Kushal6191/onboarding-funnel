@@ -1,0 +1,17 @@
+tester_id,flow,order,submitted,seconds,notes
+T1,A,1,1,742,SAMPLE ROW - invented to demonstrate scoring
+T1,B,2,1,561,SAMPLE ROW - invented to demonstrate scoring
+T2,B,1,1,498,SAMPLE ROW - invented to demonstrate scoring
+T2,A,2,0,905,SAMPLE ROW - invented to demonstrate scoring
+T3,A,1,1,688,SAMPLE ROW - invented to demonstrate scoring
+T3,B,2,1,540,SAMPLE ROW - invented to demonstrate scoring
+T4,B,1,1,612,SAMPLE ROW - invented to demonstrate scoring
+T4,A,2,1,701,SAMPLE ROW - invented to demonstrate scoring
+T5,A,1,0,980,SAMPLE ROW - invented to demonstrate scoring
+T5,B,2,1,655,SAMPLE ROW - invented to demonstrate scoring
+T6,B,1,1,530,SAMPLE ROW - invented to demonstrate scoring
+T6,A,2,1,676,SAMPLE ROW - invented to demonstrate scoring
+T7,A,1,1,810,SAMPLE ROW - invented to demonstrate scoring
+T7,B,2,1,602,SAMPLE ROW - invented to demonstrate scoring
+T8,B,1,0,720,SAMPLE ROW - invented to demonstrate scoring
+T8,A,2,1,758,SAMPLE ROW - invented to demonstrate scoring

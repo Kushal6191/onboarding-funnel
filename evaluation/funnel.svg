@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="334" viewBox="0 0 760 334" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<rect width="760" height="334" fill="#ffffff"/>
+<text x="10" y="22" font-size="15" font-weight="bold">Share of starts reaching each step (synthetic data)</text>
+<text x="202" y="56" text-anchor="end">Start application</text>
+<rect x="210" y="36" width="470.0" height="30" fill="#2e6da4"/>
+<text x="686.0" y="56">100.0%</text>
+<text x="202" y="98" text-anchor="end">Personal details</text>
+<rect x="210" y="78" width="437.5" height="30" fill="#2e6da4"/>
+<text x="653.5" y="98">93.1%</text>
+<text x="202" y="140" text-anchor="end">ID upload and selfie</text>
+<rect x="210" y="120" width="415.4" height="30" fill="#c0392b"/>
+<text x="631.4" y="140">88.4%</text>
+<text x="202" y="182" text-anchor="end">Proof of address</text>
+<rect x="210" y="162" width="332.6" height="30" fill="#2e6da4"/>
+<text x="548.6" y="182">70.8%</text>
+<text x="202" y="224" text-anchor="end">Employment and income</text>
+<rect x="210" y="204" width="254.5" height="30" fill="#2e6da4"/>
+<text x="470.5" y="224">54.1%</text>
+<text x="202" y="266" text-anchor="end">Fund the account</text>
+<rect x="210" y="246" width="244.4" height="30" fill="#2e6da4"/>
+<text x="460.4" y="266">52.0%</text>
+<text x="202" y="308" text-anchor="end">Application submitted</text>
+<rect x="210" y="288" width="220.2" height="30" fill="#2e6da4"/>
+<text x="436.2" y="308">46.9%</text>
+</svg>

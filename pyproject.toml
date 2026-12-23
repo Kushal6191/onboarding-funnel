@@ -1,0 +1,7 @@
+[project]
+name = "onboarding-funnel"
+version = "1.0.0"
+description = "Retail banking onboarding funnel: find the friction, test a redesign, size the pilot"
+requires-python = ">=3.11"
+authors = [{ name = "Kushal Swaraj Ankush" }]
+license = { text = "MIT" }
