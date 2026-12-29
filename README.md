@@ -1,5 +1,12 @@
 # Retail banking onboarding funnel
 
+**Problem:** Where do people give up when opening a bank account online, and how would you prove a redesign helps?  
+**What I built:** A SQL funnel analysis, a usability test kit and a sized experiment.  
+**Result:** Two document steps lose 34.2% of applicants, more than all other steps combined. Proving a 5-point gain needs 1,569 applicants per group.  
+**Data:** Synthetic: 20,000 simulated applicants.
+
+![Funnel chart by step](evaluation/funnel.svg)
+
 Project 06 of my engineering management portfolio. The question: **where do applicants abandon a bank's online account opening, and how would you prove a redesign fixes it?**
 
 The project has three parts:
